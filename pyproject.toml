@@ -1,0 +1,12 @@
+[project]
+name = "dev-deepagents-webapp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents>=0.3.11",
+    "fastapi>=0.128.1",
+    "python-dotenv>=1.2.1",
+    "uvicorn>=0.40.0",
+]
